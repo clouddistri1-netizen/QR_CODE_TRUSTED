@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code - José Cutileiro</title>
+    <style>
+        /* Reset básico e Dark Mode */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #121212; /* Fundo muito escuro */
+            color: #e0e0e0; /* Texto claro */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* O cartão central */
+        .card {
+            background-color: #1e1e1e; /* Cinza escuro para o cartão */
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5); /* Sombra suave */
+            text-align: center;
+            width: 100%;
+            max-width: 420px;
+            border: 1px solid #333;
+        }
+
+        h1 {
+            margin: 0 0 10px 0;
+            font-size: 1.8rem;
+            color: #ffffff;
+        }
+
+        /* A tua frase personalizada */
+        .tagline {
+            font-size: 0.9rem;
+            color: #bb86fc; /* Um roxo claro para destaque */
+            margin-bottom: 2rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 15px;
+        }
+
+        /* Estilo do Input */
+        input[type="text"] {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 1.2rem;
+            background-color: #2c2c2c;
+            border: 1px solid #444;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+            outline: none;
+        }
+
+        input[type="text"]:focus {
+            border-color: #bb86fc;
+        }
+
+        /* Estilo do Botão */
+        button {
+            background-color: #bb86fc; /* Roxo principal */
+            color: #000;
+            border: none;
+            padding: 14px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            width: 100%;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #995df0;
+            transform: translateY(-2px); /* Pequeno efeito de elevação */
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        .footer-note {
+            margin-top: 2rem;
+            font-size: 0.75rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Gerador de QR Code</h1>
+        
+        <!-- A TUA FRASE AQUI -->
+        <div class="tagline">
+            Da confiança do José Cutileiro
+        </div>
+
+        <form method="POST">
+            <input type="text" name="link" placeholder="Cola o link aqui..." required autocomplete="off">
+            <button type="submit">Baixar QR Code PNG</button>
+        </form>
+        
+        <div class="footer-note">
+            100% Seguro • Sem Logs • Sem Anúncios
+        </div>
+    </div>
+
+</body>
+</html>
